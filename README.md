@@ -29,4 +29,3 @@ Cada repositorio tiene su README con instrucciones paso a paso, su documento te�
 ## Formación
 
 - **UMSNH, Escuela de Estudios Superiores Interdisciplinarios** — 5.º semestre, Sección 1 (en curso)
-- Materia destacada: **Administración y manejo de Bases de Datos** (docente: Victor Bejar Tinoco)
